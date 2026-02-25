@@ -1,0 +1,15 @@
+h1 {
+    color:black;
+    font-size: 50px;
+}
+p {
+    color:black;
+    font-size: 20px;
+    font: ariel;
+}
+p1 {
+  position: absolute;
+  top: 5%;
+  left: 95%;
+  transform: translate(-50%, -50%);
+}
